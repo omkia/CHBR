@@ -1,0 +1,352 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\section*{Supplement S1. Additional comparisons}
+Differences are mixed minus answer-only in percentage points. Archive baselines cover 2019 through 2022. SEDE rows use separate extracts. The lower block in Table S2 changes both the eligible sample and the benchmark. In Table S3, transition percentages use observed frequencies while profile differences use common weights.
+\begin{table}[htbp]
+\centering
+\caption{Range of differences across four years and two history groups, in percentage points.}
+\label{tab:bands}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Posts & Any return & Any answer & Answer to another\\
+\midrule
+2 & $-7.61$ to $-3.91$ & $-16.60$ to $-9.11$ & $-20.15$ to $-10.64$\\
+3 & $-2.86$ to $1.29$ & $-16.68$ to $-9.58$ & $-22.53$ to $-13.06$\\
+4--5 & $0.82$ to $7.33$ & $-15.96$ to $-6.45$ & $-24.44$ to $-11.50$\\
+6--10 & $5.91$ to $12.96$ & $-13.15$ to $-4.65$ & $-24.36$ to $-13.01$\\
+11--20 & $8.83$ to $17.04$ & $-8.85$ to $-3.04$ & $-22.91$ to $-12.19$\\
+21 or more & $6.64$ to $14.01$ & $-5.05$ to $-0.42$ & $-17.48$ to $-9.13$\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.96\linewidth}{\footnotesize Minimum and maximum mixed minus answer-only differences. The last row uses observed volume distributions. Other rows compare identical counts or equally weighted counts.}
+\end{table}
+\begin{table}[htbp]
+\centering
+\caption{Differences by comparison design and sample restriction.}
+\label{tab:sens}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Comparison & Rows & Return & Answer & Other\\
+\midrule
+Baseline & 201,842 & $9.67$ & $-8.50$ & $-18.24$\\
+SEDE 2021--2022 & 46,651 & $8.22$ & $-9.99$ & $-19.49$\\
+SEDE 2024--2025 & 11,204 & $3.38$ & $-8.36$ & $-15.68$\\
+2012--2018 baselines & 426,032 & $8.45$ & $-8.59$ & $-17.69$\\
+July start & 212,116 & $9.92$ & $-8.41$ & $-18.29$\\
+Two-year follow-up & 161,417 & $9.91$ & $-7.25$ & $-18.05$\\
+First eligible year & 177,704 & $9.94$ & $-8.41$ & $-18.00$\\
+No self-answers & 100,650 & $10.61$ & $-3.17$ & $-7.61$\\
+One question if mixed & 73,016 & $6.69$ & $2.70$ & $0.95$\\
+Timing and history & 168,135 & $3.41$ & $-12.07$ & $-20.24$\\
+\midrule
+Six to ten answers & 104,657 & $17.45$ & $9.27$ & $3.18$\\
+With timing and history & 87,712 & $6.24$ & $-0.82$ & $-5.31$\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.96\linewidth}{\footnotesize Mixed minus answer-only in percentage points. Rows count retained account-years across both profiles. The upper block uses six to ten posts. The lower block selects six to ten answers, allowing additional questions. Timing includes preceding-year history. Two-year follow-up uses 2019--2021 baselines.}
+\end{table}
+\clearpage
+\begin{table}[ht]
+\centering
+\caption{Annual transitions and composition among accounts with six to ten posts.}
+\label{tab:profiles}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+\multicolumn{6}{l}{A. Next-year destinations (\%)}\\
+Baseline & Rows & Silent & Ask only & Answer only & Both\\
+\midrule
+Questions only & 50,288 & 43.68 & 41.02 & 0.75 & 14.55\\
+Answers only & 50,085 & 47.76 & 2.82 & 39.37 & 10.05\\
+Mixed & 151,757 & 38.09 & 20.99 & 11.16 & 29.77\\
+\midrule
+\multicolumn{6}{l}{B. Mixed minus answer-only (percentage points)}\\
+& & \multicolumn{2}{c}{Equal posts} & \multicolumn{2}{c}{Equal answers}\\
+Mixed subset & Rows & Return & Answer & Answer & Other\\
+\midrule
+$0 < s \leq 1/3$ & 43,600 & $8.83$ & $2.89$ & $5.51$ & $2.87$\\
+$1/3 < s \leq 2/3$ & 49,373 & $11.65$ & $-4.44$ & $6.49$ & $-3.53$\\
+$2/3 < s < 1$ & 58,784 & $9.03$ & $-18.99$ & $8.96$ & $-5.07$\\
+Self-answer & 100,765 & $9.16$ & $-11.20$ & $6.91$ & $-5.32$\\
+No self-answer & 50,992 & $10.55$ & $-3.22$ & $7.58$ & $3.25$\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.96\linewidth}{\footnotesize Rows are unweighted account-years. Rates give equal weight to all 40 year, history and post-count cells. In panel B the first three rows partition mixed accounts by question share. The last two partition them again by recorded baseline self-answering. Other requires an answer to a different known owner.}
+\end{table}
+
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Renewed answering by timing definition and benchmark.}
+\begin{tabular}{lrrr}
+\toprule
+Timing & Mixed rows & Equal posts & Equal answers\\
+\midrule
+Original & 151,757 & $-8.50$ [$-9.09$, $-7.91$] & $7.17$ [$6.85$, $7.49$]\\
+All posts & 69,750 & $-5.96$ [$-6.64$, $-5.28$] & $-4.67$ [$-5.18$, $-4.15$]\\
+Answers & 150,577 & $-0.80$ [$-1.42$, $-0.18$] & $3.29$ [$2.97$, $3.61$]\\
+Shared, initial & 69,581 & $-2.97$ [$-3.63$, $-2.30$] & $3.65$ [$3.16$, $4.15$]\\
+Shared, all posts & 69,581 & $-5.91$ [$-6.59$, $-5.23$] & $-4.63$ [$-5.15$, $-4.11$]\\
+Shared, answers & 69,581 & $0.32$ [$-0.34$, $0.97$] & $1.34$ [$0.85$, $1.82$]\\
+Paired change & 69,581 & $6.23$ [$5.91$, $6.54$] & $5.97$ [$5.74$, $6.19$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Mixed rows are account-years. Intervals are pointwise 95\% limits clustered by account. Shared rows use the same mixed records throughout. Paired change subtracts all-post timing from answer timing and includes covariance. Original and initial rows match on year, history and the column benchmark only.}
+\end{table}
+\noindent
+Of 82,007 exclusions under all-post timing, 81,121 involved more active months than answers. At equal answers an answer-only reference cannot span that many months. Requiring at least five reference accounts under both benchmarks retained 63,429 mixed observations for all-post timing and 133,859 for answer timing. Equal-answer gaps were $-4.52$ and $+3.22$ points. At ten references the gaps were $-4.05$ and $+3.13$, respectively. These thresholds change the eligible samples.
+\clearpage
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Recognition of answers to other accounts in the archive.}
+\begin{tabular}{rlrrrr}
+\toprule
+Months & Comparison & Mixed & Reference & Positive score & Accepted\\
+\midrule
+12 & All eligible & 151,757 & 50,085 & $-16.48$ [$-17.02$, $-15.95$] & $-13.48$ [$-13.94$, $-13.01$]\\
+12 & Providers & 50,267 & 26,723 & $-8.86$ [$-9.81$, $-7.91$] & $-15.18$ [$-16.20$, $-14.17$]\\
+12 & Quarter & 50,267 & 26,723 & $-7.54$ [$-8.50$, $-6.58$] & $-13.69$ [$-14.71$, $-12.67$]\\
+12 & Quarter and count & 48,917 & 25,689 & $-2.05$ [$-3.05$, $-1.05$] & $-7.01$ [$-7.95$, $-6.06$]\\
+6 & All eligible & 151,757 & 50,085 & $-13.99$ [$-14.49$, $-13.49$] & $-10.72$ [$-11.13$, $-10.30$]\\
+6 & Providers & 37,193 & 21,538 & $-8.39$ [$-9.48$, $-7.29$] & $-14.11$ [$-15.24$, $-12.98$]\\
+6 & Quarter & 37,193 & 21,538 & $-7.64$ [$-8.75$, $-6.54$] & $-13.32$ [$-14.45$, $-12.19$]\\
+6 & Quarter and count & 36,508 & 20,963 & $-2.30$ [$-3.44$, $-1.16$] & $-6.79$ [$-7.83$, $-5.76$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Months indicate the January start window for posting answers. Providers answered another identified account in that window. Quarter matches on the first such answer's quarter. Count adds the exact number of such answers. Denominators are account-years in supported groups. Brackets give 95\% account-clustered intervals. Recognition is measured at extraction, regardless of when a vote or acceptance occurred.}
+\end{table}
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{How the mixed versus answer-only difference varies by history.}
+\begin{tabular}{lrr}
+\toprule
+Equal-volume comparison & Return & Any answer\\
+\midrule
+Archive & $4.47$ [$3.27$, $5.66$] & $5.81$ [$4.63$, $7.00$]\\
+Shared, initial & $5.64$ [$4.30$, $6.99$] & $4.09$ [$2.76$, $5.43$]\\
+Shared, all posts & $2.45$ [$1.08$, $3.82$] & $0.79$ [$-0.58$, $2.15$]\\
+Shared, answers & $2.91$ [$1.58$, $4.25$] & $0.99$ [$-0.32$, $2.30$]\\
+SEDE 2021 & $4.90$ [$2.46$, $7.34$] & $5.52$ [$3.10$, $7.94$]\\
+SEDE 2023 & $5.98$ [$2.19$, $9.77$] & $7.88$ [$4.25$, $11.51$]\\
+SEDE 2024 & $6.19$ [$0.73$, $11.64$] & $10.87$ [$5.70$, $16.05$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Each estimate subtracts the established gap from the first-observed gap. A positive estimate means a larger advantage or smaller deficit among first-observed accounts. The archive estimates use account-clustered intervals. SEDE intervals combine independent within-year history groups. Estimates from different years may share accounts and should not be treated as independent.}
+\end{table}
+\noindent
+\textbf{Uncertainty.} Within each year, history and volume combination, we center each mixed outcome minus its matched reference rate. Each reference observation contributes its negative residual times the total matching weight assigned to its group divided by group size. We sum these contributions by account before squaring and summing across accounts. Paired estimates use differences in account contributions. The resulting intervals condition on observed support. Sparse reference groups can understate variation.
+\clearpage
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Subsequent participation by posting volume in SEDE.}
+\begin{tabular}{rlrrr}
+\toprule
+Year & Posts & Minimum & Return & Any answer\\
+\midrule
+2023 & 2 & 7935 & $-6.40$ [$-7.01$, $-5.80$] & $-11.54$ [$-12.09$, $-10.98$]\\
+2023 & 3 & 2456 & $-3.30$ [$-4.46$, $-2.14$] & $-12.74$ [$-13.81$, $-11.66$]\\
+2023 & 4--5 & 655 & $0.69$ [$-0.75$, $2.13$] & $-11.81$ [$-13.18$, $-10.45$]\\
+2023 & 6--10 & 156 & $6.76$ [$4.86$, $8.65$] & $-9.95$ [$-11.77$, $-8.14$]\\
+2023 & 11--20 & 26 & $7.18$ [$3.97$, $10.39$] & $-8.11$ [$-11.29$, $-4.94$]\\
+2024 & 2 & 4788 & $-4.94$ [$-5.55$, $-4.34$] & $-7.78$ [$-8.33$, $-7.23$]\\
+2024 & 3 & 1392 & $-3.44$ [$-4.72$, $-2.16$] & $-9.20$ [$-10.36$, $-8.03$]\\
+2024 & 4--5 & 358 & $-1.33$ [$-3.14$, $0.49$] & $-10.59$ [$-12.27$, $-8.91$]\\
+2024 & 6--10 & 61 & $3.38$ [$0.65$, $6.11$] & $-8.36$ [$-10.95$, $-5.77$]\\
+2024 & 11--20 & 9 & $2.70$ [$-2.40$, $7.80$] & $-9.89$ [$-14.93$, $-4.85$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Each baseline is followed for one year. Minimum is the smallest observed account count for one profile, exact volume and history in each band. Approximate 95\% intervals weight all exact volumes and both histories equally. Small cells, particularly at high volume, warrant caution. All forty six-to-ten-post group counts and outcomes matched the earlier exports.}
+\end{table}
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Questions receiving a response within fixed windows (percent).}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Source & Year & Questions & Any 1 & Any 7 & Any 30 & Peer 1 & Peer 7 & Peer 30\\
+\midrule
+Archive & 2019 & 1,762,223 & 68.51 & 75.75 & 78.27 & 61.87 & 67.13 & 68.95\\
+Archive & 2020 & 1,864,330 & 67.54 & 74.86 & 77.43 & 60.43 & 65.63 & 67.48\\
+Archive & 2021 & 1,544,773 & 65.80 & 73.31 & 76.06 & 58.76 & 64.12 & 66.11\\
+Archive & 2022 & 1,351,183 & 63.41 & 71.28 & 74.22 & 56.76 & 62.41 & 64.59\\
+Archive & 2023 & 954,577 & 49.42 & 57.31 & 60.22 & 44.08 & 49.84 & 52.05\\
+SEDE & 2023 & 787,532 & 58.92 & 68.29 & 71.76 & 51.83 & 58.55 & 61.15\\
+SEDE & 2024 & 398,286 & 55.43 & 66.49 & 70.47 & 48.28 & 56.31 & 59.32\\
+SEDE & 2025 & 108,855 & 55.00 & 67.33 & 71.90 & 47.22 & 56.44 & 60.03\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize The denominator is all retained questions created in that calendar year, including those without a known owner. Any includes self-answers. Peer requires a different identified owner. Windows include responses up to 24 hours, seven days and thirty days after creation, including across year boundaries. Snapshot differences can alter the denominator and the observed responses. No question is counted more than once per column.}
+\end{table}
+\clearpage
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Recognition, reach and earliest responses among eligible contributors.}
+\begin{tabular}{lrrr}
+\toprule
+Outcome & Archive & SEDE 2023 & SEDE 2024\\
+\midrule
+Positive score & $-16.48$ [$-17.02$, $-15.95$] & $-14.60$ [$-16.08$, $-13.12$] & $-12.01$ [$-14.05$, $-9.97$]\\
+Accepted & $-13.48$ [$-13.94$, $-13.01$] & $-11.12$ [$-12.34$, $-9.90$] & $-7.86$ [$-9.31$, $-6.40$]\\
+Multiple recipients & $-17.25$ [$-17.78$, $-16.72$] & $-16.31$ [$-17.81$, $-14.80$] & $-12.82$ [$-14.84$, $-10.80$]\\
+Earliest response & $-17.48$ [$-18.02$, $-16.93$] & --- & ---\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Equal-volume gaps in percentage points with pointwise 95\% intervals. Each outcome requires an answer to a different known account. Multiple recipients means at least two distinct owners in the follow-up year. Earliest means the account supplied a first retained answer to a question, including ties. Dashes indicate unobserved outcomes. Archive limits cluster by account. SEDE limits use independent within-year proportions conditional on weights.}
+\end{table}
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Minimum number of reference observations per match.}
+\begin{tabular}{rrrrrr}
+\toprule
+Minimum & All posts, rows & Gap & Answers, rows & Gap & Cells\\
+\midrule
+1 & 69,750 & $-4.67$ & 150,577 & $3.29$ & 40\\
+2 & 68,492 & $-4.62$ & 147,942 & $3.27$ & 40\\
+5 & 63,429 & $-4.52$ & 133,859 & $3.22$ & 40\\
+10 & 54,122 & $-4.05$ & 106,632 & $3.13$ & 40\\
+20 & 36,721 & $-3.33$ & 63,218 & $3.29$ & 39\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Rows count eligible mixed account-years under each timing definition. Every retained observation must have at least the stated number of answer-only records at both matching benchmarks. Gaps concern renewed answering at equal prior answers. We weight the supported combinations of year, history and volume equally. At 20 references, each specification loses one combination.}
+\end{table}
+\noindent
+\textbf{Interpreting the denominators.} A contributor who does not answer in the follow-up year contributes a zero to every recognition measure in Table S9. Table S5 also considers contributors who answered another owner. Its final specification compares providers with the same number of such answers and quarter of first response. Both characteristics arise after baseline. This comparison illustrates how opportunities to receive recognition vary among providers. Positive scores and acceptance measure recognition, multiple recipients measure reach, and earliest responses describe timing. None directly measures answer quality.
+
+\medskip\noindent
+\textbf{Reading across sources.} The original archive and SEDE provide different views of surviving content. For example, the difference between their 2023 question counts cannot be explained by changing calendar windows alone. Individual record histories are unavailable for reconciling these snapshots. Table S8 therefore presents the two series separately.
+\clearpage
+\begin{table}[!ht]
+\centering
+\caption{Baseline accounts and accounts with any post the next year.}
+\label{tab:archive}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Established}&\multicolumn{2}{c}{First observed}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Baseline & Eligible & Returned & Eligible & Returned\\
+\midrule
+2019 & 529,242 & 245,032 & 476,842 & 109,345\\
+2020 & 545,415 & 228,647 & 523,699 & 108,624\\
+2021 & 507,434 & 207,574 & 462,909 & 89,461\\
+2022 & 477,611 & 177,139 & 445,949 & 69,636\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.92\linewidth}{\footnotesize All posting roles and volumes are included. Each account appears once per active baseline year.}
+\end{table}
+
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Answering differences on the same eligible mixed accounts at equal prior answer counts.}
+\begin{tabular}{lrrrr}
+\toprule
+Sample & Rows & All posts & Answers & Paired shift\\
+\midrule
+Shared & 69,581 & $-4.63$ [$-5.15$, $-4.11$] & $1.34$ [$0.85$, $1.82$] & $5.97$ [$5.74$, $6.19$]\\
+Mixed weights & 69,581 & $-5.14$ [$-5.59$, $-4.69$] & $0.53$ [$0.11$, $0.96$] & $5.67$ [$5.48$, $5.86$]\\
+First observed & 20,371 & $-3.15$ [$-4.02$, $-2.28$] & $3.06$ [$2.26$, $3.86$] & $6.21$ [$5.84$, $6.58$]\\
+Established & 49,210 & $-6.11$ [$-6.67$, $-5.55$] & $-0.39$ [$-0.94$, $0.15$] & $5.72$ [$5.47$, $5.97$]\\
+At least five & 61,373 & $-4.24$ [$-4.79$, $-3.69$] & $1.30$ [$0.77$, $1.82$] & $5.54$ [$5.32$, $5.76$]\\
+At least ten & 50,113 & $-3.18$ [$-3.83$, $-2.52$] & $1.61$ [$0.98$, $2.24$] & $4.78$ [$4.56$, $5.01$]\\
+History contrast & 69,581 & $2.96$ [$1.92$, $4.00$] & $3.46$ [$2.49$, $4.43$] & $0.49$ [$0.04$, $0.94$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Timing uses the number of active months and last such month. Paired shifts subtract the all-post gap from the answer-timing gap. Mixed weights use observed frequencies of eligible mixed observations. Other rows weight supported cells equally. Minimum thresholds apply to all four reference matches simultaneously. The history contrast subtracts established from first-observed, accounting for shared contributors across years. All intervals are pointwise 95\% limits clustered by account.}
+\end{table}
+\noindent
+\textbf{Why the benchmark moves.} Let $M$ denote the mixed rate and let $C_P$ and $C_A$ denote the reference rates matched on posting and answering months. Under identical mixed weights,
+\[
+(M-C_A)-(M-C_P)=C_P-C_A.
+\]
+At equal answers $M=46.46\%$, $C_P=51.09\%$ and $C_A=45.12\%$. The paired shift is 5.97 points. The shift is zero by construction where both timing definitions coincide.
+
+\medskip\noindent
+Of the 69,581 shared observations, 35,211 had identical timing. An additional 21,402 posted in more months than they answered but ended both activities in the same month. Their weighted contribution was 2.28 points. The remaining 12,968 posted after their last answering month and contributed 3.68 points. Components are rounded independently. These are partitions of the observed shift. The last group differs on both dimensions, so its contribution cannot identify a separate effect of recency.
+\clearpage
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{How low volumes enter the two-to-twenty-post comparison.}
+\begin{tabular}{lllrrrr}
+\toprule
+Source & Weights & Outcome & Mixed & Reference & Share & Contribution\\
+\midrule
+Archive & Equal & Return & 63.53 & 54.33 & 10.53 & $-0.31$\\
+Archive & Observed & Return & 46.67 & 45.82 & 53.64 & $-2.23$\\
+Archive & Equal & Answer & 44.02 & 51.82 & 10.53 & $-1.35$\\
+Archive & Observed & Answer & 30.37 & 42.62 & 53.64 & $-7.33$\\
+2023 & Equal & Return & 53.09 & 47.97 & 10.53 & $-0.51$\\
+2023 & Observed & Return & 34.05 & 37.19 & 63.07 & $-3.84$\\
+2023 & Equal & Answer & 36.94 & 46.35 & 10.53 & $-1.28$\\
+2023 & Observed & Answer & 21.89 & 35.12 & 63.07 & $-8.34$\\
+2024 & Equal & Return & 42.93 & 41.20 & 10.53 & $-0.44$\\
+2024 & Observed & Return & 22.63 & 26.65 & 67.73 & $-3.80$\\
+2024 & Equal & Answer & 30.90 & 40.32 & 10.53 & $-0.89$\\
+2024 & Observed & Answer & 14.52 & 25.34 & 67.73 & $-6.69$\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Rates and shares are percentages. Share is the weight of the two- and three-post cells. Contribution is the signed sum of weighted gaps in those cells, in percentage points. The remaining cells make up the difference between this contribution and Table 2. Subtraction of printed rates can differ from the gap by rounding.}
+\end{table}
+\noindent
+\textbf{Population represented.} Each combination $j$ of year, history and exact volume has a mixed and an answer-only rate. Let $d_j$ be the mixed minus answer-only difference, and $n_j$ the number of observations in both groups combined. We average the differences using either $w_j=1/J$ or $w_j=n_j/N$, where $N=\sum_j n_j$. The archive has $J=152$ combinations, and each later cohort has 38. Both profiles contribute to estimation of the observed weights.
+
+\medskip\noindent
+\textbf{Intervals for Table 2.} In proportion units let $D=\sum_j w_j d_j$. In group $g$ of cell $j$ each observation contributes
+\[
+  s_g\,\frac{w_j}{n_{jg}}(Y_i-\bar Y_{jg})
+  + I_{\mathrm{observed}}\,\frac{d_j-D}{N},
+\]
+where $s_g$ is positive one for mixed and negative one for answer-only. The second term accounts for estimating the pooled distribution and vanishes with fixed equal weights. We sum these contributions within each archive account before taking the square root of the sum of squares. For SEDE, each account appears once within a year and grouped binary outcome counts give the corresponding sum directly. Intervals use 1.96 standard errors on either side of the estimate. They describe sensitivity to account composition within the retained years, excluding changes in which records survive.
+
+\medskip\noindent
+\textbf{Scope of the results.} The 2021 SEDE rerun covers the six-to-ten-post comparison only. The broader comparison uses archive baselines from 2019 through 2022 and SEDE baselines from 2023 and 2024. The estimates are descriptive, and the archive and SEDE samples should not be combined into an uninterrupted trend.
+\clearpage
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Return and answering under alternative weights for two to twenty posts.}
+\begin{tabular}{llrrr}
+\toprule
+Baseline & Observed weights & Rows & Return & Answer\\
+\midrule
+Archive & Volume & 1,136,871 & $1.42$ [$1.21$, $1.63$] & $-11.36$ [$-11.56$, $-11.16$]\\
+Archive & Year and history & 1,136,871 & $8.55$ [$8.15$, $8.95$] & $-8.45$ [$-8.87$, $-8.03$]\\
+2023 & Volume & 167,440 & $-2.18$ [$-2.70$, $-1.67$] & $-11.52$ [$-12.00$, $-11.04$]\\
+2023 & Year and history & 167,440 & $4.76$ [$3.49$, $6.04$] & $-10.62$ [$-11.92$, $-9.31$]\\
+2024 & Volume & 98,047 & $-2.91$ [$-3.49$, $-2.32$] & $-8.79$ [$-9.33$, $-8.25$]\\
+2024 & Year and history & 98,047 & $2.26$ [$0.39$, $4.14$] & $-10.58$ [$-12.48$, $-8.69$]\\
+2019 & Joint & 300,625 & $1.96$ [$1.58$, $2.33$] & $-11.16$ [$-11.53$, $-10.79$]\\
+2020 & Joint & 315,566 & $0.62$ [$0.25$, $0.98$] & $-12.47$ [$-12.83$, $-12.11$]\\
+2021 & Joint & 272,566 & $-0.26$ [$-0.64$, $0.13$] & $-13.20$ [$-13.58$, $-12.83$]\\
+2022 & Joint & 248,114 & $1.06$ [$0.67$, $1.45$] & $-12.22$ [$-12.59$, $-11.84$]\\
+\bottomrule
+\end{tabular}
+
+\parbox{0.98\linewidth}{\footnotesize Mixed minus answer-only differences in percentage points with pointwise 95\% intervals. The first six rows change one distribution at a time relative to equal weights in Table 2. The last four use each archive year's own joint distribution of history and volume. Rows count eligible account-years in both profiles combined.}
+\end{table}
+\noindent
+\textbf{How to read the weights.} For the volume rows, we first average gaps equally over year and history combinations at each exact count. We then average these results using observed frequencies of the 19 counts. For the year and history rows we average equally over counts within each year and history combination, then weight those averages by the frequencies of those combinations. In a single SEDE cohort only the history distribution varies in this second step.
+
+\medskip\noindent
+\textbf{Example.} In 2024 the return estimate was $+1.73$ points with equal cell weights. Using the observed volume distribution alone gave $-2.91$ points. Keeping volumes equally weighted and using observed history frequencies gave $+2.26$ points. The joint estimate of $-4.02$ points retains the association between volume and history. The two separate changes are descriptive comparisons and cannot be added to recover the joint estimate.
+
+\medskip\noindent
+\textbf{Uncertainty.} Within the relevant sample, let $G$ collect cells sharing the observed characteristic, $n_G$ count their combined observations and $|G|$ count their cells. For $j$ in $G$, use $w_j=n_G/(N|G|)$ in the Table S13 calculation and replace $d_j$ in the weight estimation term by the unweighted average gap across $G$. For the annual joint rows each set contains one cell and $N$ counts that year's observations. We preserve archive account clusters. The annual intervals do not test differences between years.
+\input{peer_table.tex}\end{document}
+
+

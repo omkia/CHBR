@@ -1,0 +1,35 @@
+\clearpage
+\section*{Peer responses and self-answers}
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Who answered another account? Archive baselines, 2019--2022.}
+\begin{tabular}{lrrr}
+\toprule
+Outcome or benchmark & Mixed (\%) & Answer-only (\%) & Gap [95\% interval]\\
+\midrule
+\multicolumn{4}{l}{\textit{A. Asked and answered in follow-up, all 1,136,871 baseline observations}}\\
+At least one peer response & 12.96 & 7.64 & $5.32$ [$5.20$, $5.44$]\\
+Self-answers only & 7.24 & 0.92 & $6.32$ [$6.25$, $6.39$]\\
+Unresolved ownership & 0.11 & 0.04 & $0.08$ [$0.07$, $0.09$]\\
+\midrule
+\multicolumn{4}{l}{\textit{B. Previous peer respondents, pooled weights, 771,380 observations}}\\
+Any return & 52.98 & 47.45 & $5.53$ [$5.30$, $5.75$]\\
+Any answer & 38.96 & 44.27 & $-5.31$ [$-5.53$, $-5.08$]\\
+Any peer response & 33.16 & 43.06 & $-9.90$ [$-10.12$, $-9.67$]\\
+\midrule
+\multicolumn{4}{l}{\textit{C. Peer response, fixed set of 409,879 mixed observations}}\\
+Equal posts & 35.88 & 45.89 & $-10.01$ [$-10.24$, $-9.78$]\\
+Equal peer responses & 35.88 & 30.63 & $5.24$ [$5.07$, $5.42$]\\
+\midrule
+\multicolumn{4}{l}{\textit{D. At least two prior peer responses, fixed set of 207,926 mixed observations}}\\
+Equal posts & 47.53 & 52.55 & $-5.02$ [$-5.34$, $-4.69$]\\
+Equal peer responses & 47.53 & 42.91 & $4.63$ [$4.36$, $4.90$]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent Panel A partitions the both-roles row of Table 1. Its percentages use all baseline account-years in each profile after standardization. Panel B re-estimates the pooled weights among previous peer respondents. Panels C and D average over mixed observations only, comparing each with the mean of the corresponding answer-only cell. The reference samples contain 361,501 and 1,056,152 observations in C and 204,035 and 352,907 in D, respectively. All gaps are mixed minus answer-only in percentage points before rounding.
+
+\medskip\noindent
+\textbf{Uncertainty.} Panels A and B use the pooled calculation in Table S13. For each of C and D let $M$ be the total number of mixed observations. Within cell $j$ let $m_j$ and $c_j$ be the mixed and reference counts and $r_j$ the reference rate. For the estimated gap $D$ in proportion units, the linearized contribution of a mixed observation is $(Y_i-r_j-D)/M$. For a reference observation it is $-m_j(Y_i-r_j)/(M c_j)$. Sum contributions within account, square each sum and add across accounts. The square root gives the standard error. Intervals are pointwise. The two rows of each panel reuse accounts and do not provide independent estimates.
+

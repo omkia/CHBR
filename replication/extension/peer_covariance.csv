@@ -1,0 +1,17 @@
+sample,outcome,cross_sum
+all,returned,2.279937797482373e-08
+all,answered,2.5649781029298943e-08
+all,peer,3.5054663040199456e-08
+all,both,2.5381807535992705e-08
+all,answers_only,5.4674148842430076e-08
+all,joint_peer,1.6985811210059664e-08
+all,joint_unknown,3.1893594823511058e-12
+all,joint_self,8.130769334853304e-09
+prior_peer,returned,2.675760200390995e-08
+prior_peer,answered,3.1084601742651646e-08
+prior_peer,peer,3.293072897742193e-08
+prior_peer,both,3.964390425201663e-08
+prior_peer,answers_only,6.48813491258024e-08
+prior_peer,joint_peer,3.247723712341309e-08
+prior_peer,joint_unknown,-1.0599407477250922e-12
+prior_peer,joint_self,8.535024027041154e-10
